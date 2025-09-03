@@ -197,5 +197,3 @@ Access `localhost:8080` from your local PC’s browser and register an account o
   * **CONTEXT**: `Start/(x)sys.query`
   * **SYSTEM**: Instructions for the LLM
 * Use **Preview** to test the functionality.
-
-![demo](dify.jpg)
