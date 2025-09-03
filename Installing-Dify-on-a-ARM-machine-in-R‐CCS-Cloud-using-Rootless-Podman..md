@@ -182,7 +182,7 @@ Access `localhost:8080` from your local PC’s browser and register an account o
 * Configure Ollama
   * Authorization Name: ollama
   * Model Type: LLM
-  * Model Name: gpt-oss:20b (ollamaでpullしてあるモデル名を指定する)
+  * Model Name: gpt-oss:20b (Specify the model name that has been pulled with Ollama)
   * API endpoint URL: http://ollama:11434/v1
   * Model context size: 4096
 
