@@ -196,6 +196,7 @@ Access `localhost:8080` from your local PC’s browser and register an account o
   * **MODEL**: `gpt-oss:20`
   * **CONTEXT**: `Start/(x)sys.query`
   * **SYSTEM**: Instructions for the LLM
-![dify](https://github.com/user-attachments/assets/a12bc7c3-bc05-44b2-852d-0dba06d91416)
+  * Use **Preview** to test the functionality.
 
-* Use **Preview** to test the functionality.
+![dify](https://github.com/user-attachments/assets/10ab283d-5509-45ee-996e-6ce0e9b07d48)
+
