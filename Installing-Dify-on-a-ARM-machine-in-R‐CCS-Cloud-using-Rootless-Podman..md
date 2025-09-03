@@ -1,4 +1,4 @@
-# Environment Setup
+# Environment Setup (Root Operation)
 
 Install the packages `podman-docker` and `podman-plugin`. 
 `podman-docker` emulates the Docker command using Podman, and `podman-plugin` provides additional plugins for Podman such as volume and network support.
